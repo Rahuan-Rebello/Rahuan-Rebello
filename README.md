@@ -61,11 +61,6 @@ Busco desenvolver soluções que resolvam problemas reais, aplicando conheciment
 Atualmente, busco aprofundar meus conhecimentos em sistemas embarcados, segurança digital e métodos de otimização para executar aplicações de inteligência artificial em hardware com recursos limitados.
 
 
-## Estatísticas do GitHub (opcional; serviço externo)
-
-![Estatísticas](https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=github_dark)
-![Linguagens](https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=github_dark)
-
 ## Contato
 
 Aberto a conversar sobre desenvolvimento, automação, projetos tecnológicos e oportunidades freelance. Confira os contatos disponíveis no meu perfil do GitHub.
